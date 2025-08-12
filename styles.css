@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.calculator {
+    display: flex;
+    flex-direction: column;
+    width: 470px;
+    height: 700px;
+    text-align: center;
+    background:linear-gradient(rgb(173, 6, 6),#730606, #000000);
+    margin: 10px 50px 10px 500px;
+    border-radius: 45px;
+}
+#display {
+    width: 82%;
+    height: 30%;
+    background:linear-gradient( #3b0404, maroon, rgb(173, 6, 6),#730606,#5a0707, rgb(58, 6, 6));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin:30px 30px 20px 40px;
+    border: solid 2px #6f0505;
+    font-size: 40px;
+    font-weight: 200;
+    text-align: right;
+    color:white;
+    text-shadow: white 0px 0px 10px;
+    border-radius: 30px;
+    box-shadow: rgb(48, 5, 5) 0px 0px 30px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 buttons per row */
+    gap: 10px;
+    padding: 60px;
+    width: calc(85% - 20px); /* match calculator width with padding */
+    margin: 0 auto;
+}
+button {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(rgb(249, 204, 204),white,white, rgb(242, 160, 160));
+    border-radius: 10px;
+    color: black;
+    font-size: 20px;
+    box-shadow: rgb(55, 8, 8) 0px 0px 30px;
+    cursor: pointer;
+}
+button:hover {
+    width: 67px;
+    height: 67px;
+    background: linear-gradient(rgb(249, 212, 212),white,white,white,white, rgb(247, 175, 175));
+    border:white;
+    box-shadow: rgb(231, 217, 217) 0px 0px 30px;
+}
+#operators {
+    background: rgb(254, 216, 3);
+    color: black;
+    font-weight: 800;
+    font-size: 30px;
+}
+#c {
+    background:radial-gradient( white);
+    color:rgb(67, 3, 3);
+    font-weight: 800;
+}
+#output {
+    background: radial-gradient(white);
+    font-weight: 800;
+    color: rgb(70, 6, 6);
+    width:405%;
+    margin-top: 10px;
+    height: 130%;
+    border-radius: 40px;
+}
+#backspace {
+    background: radial-gradient(red);
+    color: rgb(70, 6, 6);
+    font-weight: 800;
+    font-size: 30px;
+}
